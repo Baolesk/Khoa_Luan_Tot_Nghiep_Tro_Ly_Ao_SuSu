@@ -56,3 +56,5 @@ Vehicle ECU
 ## 📘 Thesis Report
 
 - 📄 [Download Full Thesis Report (PDF)](docs/Bao_Cao_Cuoi_Ky.pdf)
+## Node-RED Flow
+- [Download Node-RED flow (JSON)](docs/nodered/Node_RED.json)
