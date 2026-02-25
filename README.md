@@ -27,6 +27,11 @@ Vehicle ECU
 - Jetson Nano
 - Speech Recognition
 
+## 📘 Graduation Thesis
+- 📄 [Download Full Thesis Report (PDF)](docs/Bao_Cao_Cuoi_Ky.pdf)
+## Node-RED Flow
+- [Download Node-RED flow (JSON)](docs/nodered/Node_RED.json)
+
 ## Demo
 
 ### Node-RED Flow
@@ -52,9 +57,3 @@ Vehicle ECU
 
 ### General Block Diagram
 ![Overview](docs/images/sdktq.png)
-
-## 📘 Thesis Report
-
-- 📄 [Download Full Thesis Report (PDF)](docs/Bao_Cao_Cuoi_Ky.pdf)
-## Node-RED Flow
-- [Download Node-RED flow (JSON)](docs/nodered/Node_RED.json)
