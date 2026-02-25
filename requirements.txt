@@ -1,0 +1,13 @@
+obd
+paho-mqtt
+SpeechRecognition
+requests
+pygame
+Pillow
+tkinter
+json
+os
+time
+threading
+re
+sys
