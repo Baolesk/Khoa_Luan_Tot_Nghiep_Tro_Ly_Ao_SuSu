@@ -1,0 +1,587 @@
+[
+  {
+    "comment0": "Ctrl + F để tìm các chủ đề dưới đây từ 1 - 5",
+    "comment1": "Tổng quan đề tài",
+    "comment2": "Câu hỏi người lái - chủ xe",
+    "comment3": "Câu hỏi kỹ thuật viên – chẩn đoán",
+    "comment4": "Câu hỏi kiến thức tổng quan – đồ án / giảng viên",
+    "comment5": "Câu hỏi chung về SuSu – thông tin hệ thống"
+  },
+  {
+    "comment": "Tổng quan đề tài"
+  },
+  {
+    "source": "tong_quan",
+    "text": "Tài liệu kỹ thuật ô tô cung cấp kiến thức về cấu tạo, nguyên lý làm việc và chẩn đoán các hệ thống: động cơ, nhiên liệu, đánh lửa, nạp, xả, khởi động, điện thân xe, module điều khiển, mã lỗi OBD-II. Trợ lý ảo SuSu sử dụng các kiến thức này để hỗ trợ kỹ sư trong phân tích hư hỏng."
+  },
+  {
+    "source": "thong_so_dong_co",
+    "text": "Thông số động cơ bao gồm dung tích, tỷ số nén, công suất cực đại, mô-men xoắn cực đại, thứ tự nổ, khe hở bugì, áp suất dầu bôi trơn, nhiệt độ làm việc, giá trị chân không, tốc độ không tải. Chẩn đoán luôn cần so sánh dữ liệu đo được với thông số chuẩn của nhà sản xuất."
+  },
+  {
+    "source": "he_thong_khoi_dong",
+    "text": "Hệ thống khởi động gồm ắc quy, khóa điện hoặc nút Start/Stop, rơ le đề, mô tơ đề và bánh đà. Khi kích hoạt, dòng điện lớn cấp cho mô tơ đề quay trục khuỷu. Điện áp ắc quy tụt quá thấp hoặc tiếp điểm kém sẽ làm đề yếu hoặc không quay."
+  },
+  {
+    "source": "he_thong_khoi_dong",
+    "text": "Các hư hỏng thường gặp hệ thống khởi động: nhấn đề không phản ứng (mất nguồn, hỏng rơ le, dây mass lỏng); đề quay yếu (ắc quy yếu, kẹt cơ khí); đề quay nhưng không ăn khớp bánh đà (bánh răng đề mòn). Kỹ thuật viên cần đo điện áp khi đề, kiểm tra sụt áp trên dây, và tình trạng cơ khí mô tơ đề."
+  },
+  {
+    "source": "he_thong_nap",
+    "text": "Hệ thống nạp điện gồm máy phát, tiết chế và ắc quy. Máy phát nạp cho ắc quy và cung cấp điện cho tải khi động cơ chạy. Điện áp nạp bình thường khoảng 13.8-14.5V. Nếu điện áp thấp, xe dễ hết bình; nếu quá cao, có thể gây hư hỏng thiết bị điện."
+  },
+  {
+    "source": "he_thong_nap",
+    "text": "Lỗi hệ thống nạp: đèn báo ắc quy sáng, điện áp dưới 13V hoặc trên 15V, tiếng kêu dây đai, máy phát nóng bất thường. Nguyên nhân: dây đai trượt, tiết chế hỏng, diode cháy, mass kém. Cần đo điện áp không tải và có tải, kiểm tra dây và tiếp điểm."
+  },
+  {
+    "source": "he_thong_danh_lua",
+    "text": "Hệ thống đánh lửa tạo tia lửa điện đúng thời điểm ở bugì để đốt cháy hòa khí. Thành phần chính: ECU, cảm biến CKP/CMP, cuộn đánh lửa, bugì, dây cao áp (nếu có). Thời điểm đánh lửa được điều chỉnh theo tải, tốc độ, nhiệt độ và chống kích nổ."
+  },
+  {
+    "source": "he_thong_danh_lua",
+    "text": "Triệu chứng lỗi đánh lửa: khó nổ, rung giật, hụt ga, tăng tốc kém, tiêu hao nhiên liệu tăng, xuất hiện mã P0300-P030x. Kiểm tra bugì (màu sắc, khe hở), cuộn đánh lửa, dây cao áp, dạng sóng CKP/CMP và dữ liệu misfire trong OBD."
+  },
+  {
+    "source": "he_thong_nhien_lieu_xang",
+    "text": "Hệ thống phun xăng điện tử EFI gồm bơm xăng, lọc, ống phân phối, kim phun, điều áp, cảm biến MAF/MAP, TPS, ECT, O2. ECU tính lượng phun dựa trên tải và điều chỉnh theo phản hồi lambda để giữ hòa khí gần tỷ lệ stoichiometric."
+  },
+  {
+    "source": "he_thong_nhien_lieu_xang",
+    "text": "Lỗi nhiên liệu xăng: khó nổ, hụt ga, chết máy khi tải, khói đen hoặc báo lỗi P0171/P0172. Kỹ thuật viên cần đo áp suất nhiên liệu, kiểm tra bơm, lọc, kim phun, rò rỉ ống và đánh giá dữ liệu fuel trim, O2 sensor."
+  },
+  {
+    "source": "he_thong_nhien_lieu_diesel",
+    "text": "Hệ thống common rail diesel gồm bơm cao áp, rail, kim phun điện tử, cảm biến và van điều khiển áp suất. Áp suất rail rất cao, ECU điều khiển chính xác thời điểm và lượng phun để giảm ồn, khói và tăng hiệu suất."
+  },
+  {
+    "source": "he_thong_nhien_lieu_diesel",
+    "text": "Các hư hỏng diesel thường gặp: khó nổ, khói đen, khói trắng, rung giật. Nguyên nhân: lọc tắc, bơm cao áp mòn, kim phun rò, cảm biến áp suất rail sai. Cần kiểm tra áp suất rail thực tế, lượng hồi kim phun, chất lượng nhiên liệu và mã lỗi kèm theo."
+  },
+  {
+    "source": "he_thong_xa",
+    "text": "Hệ thống xả dẫn khí cháy ra ngoài, giảm ồn và xử lý khí thải với xúc tác ba chức năng hoặc DOC/DPF/SCR. Tình trạng tắc ống xả hoặc xúc tác hỏng sẽ làm xe ì, nhiệt độ cao, tiêu hao tăng."
+  },
+  {
+    "source": "he_thong_xa",
+    "text": "Mã P0420 và các lỗi liên quan hiệu suất xúc tác cần kiểm tra rò rỉ khí xả, tình trạng xúc tác, tín hiệu cảm biến O2 trước/sau, và xem có misfire hoặc hòa khí đậm kéo dài làm hỏng xúc tác không."
+  },
+  {
+    "source": "module_dieu_khien_khung_suon_bcm",
+    "text": "Module điều khiển khung sườn/BCM quản lý các chức năng thân xe: đèn, gạt mưa, khóa cửa, cảnh báo, cảm biến thân xe. BCM giao tiếp với ECU khác qua CAN. Lỗi BCM có thể gây nhiều hiện tượng lạ cùng lúc."
+  },
+  {
+    "source": "module_dieu_khien_khung_suon_bcm",
+    "text": "Khi có mã Uxxxx hoặc lỗi liên quan BCM: cần kiểm tra nguồn, mass, cầu chì, giắc cắm và đường CAN. Đo điện áp nguồn cấp BCM, kiểm tra xem BCM có thức dậy đúng theo tín hiệu khóa, cửa, chìa hay không."
+  },
+  {
+    "source": "module_chia_khoa_thong_minh_smartkey",
+    "text": "Hệ thống chìa khóa thông minh (Smart Key) gồm chìa phát sóng, anten nhận, module SMK/BCM và ECU động cơ. Hệ thống cho phép mở khóa và khởi động không cần tra chìa cơ, nhưng vẫn phụ thuộc nhận dạng mã hợp lệ."
+  },
+  {
+    "source": "module_chia_khoa_thong_minh_smartkey",
+    "text": "Lỗi Smart Key: không nhận chìa, không Start được, báo chìa không hợp lệ. Nguyên nhân: hết pin chìa, anten nhận yếu, nhiễu sóng, module SMK/BCM lỗi. Kiểm tra pin chìa, thử chìa khác, kiểm tra cầu chì, và dùng máy chẩn đoán đọc mã trong hệ thống chìa."
+  },
+  {
+    "source": "obd_can",
+    "text": "Chuẩn OBD-II cho phép đọc mã lỗi, dữ liệu tức thời và khung đóng băng. Chuẩn CAN bus là xương sống truyền thông trên xe giữa ECU động cơ, hộp số, ABS, túi khí, BCM, Smart Key. Lỗi Uxxxx thường là mất liên lạc trên mạng CAN."
+  },
+  {
+    "source": "obd_chan_doan",
+    "text": "Quy trình chẩn đoán: đọc mã lỗi, xem dữ liệu hiện hành (RPM, MAP, MAF, ECT, O2, fuel trim), kiểm tra điều kiện xuất hiện lỗi, xác nhận triệu chứng thực tế, khoanh vùng hệ thống, đo kiểm từng bước thay vì thay phụ tùng theo cảm tính."
+  },
+  {
+    "source": "phan_tich_misfire",
+    "text": "Khi có misfire: đối chiếu P0300-P030x với xi lanh tương ứng, xem dữ liệu misfire counter, fuel trim, O2, nghe tiếng nổ, rút bugì quan sát màu, đo áp suất nén, đổi chéo bugì/bobin/kim phun để xác định vị trí hư hỏng."
+  },
+  {
+    "source": "phan_tich_khoi",
+    "text": "Khói đen: hòa khí đậm hoặc phun quá nhiều. Khói trắng liên tục: nước vào buồng cháy, ron quy lát, nứt mặt máy. Khói xanh: dầu lọt buồng đốt. Màu khói kết hợp với mã lỗi và dữ liệu OBD giúp xác định nhanh khu vực hư hỏng."
+  },
+  {
+    "source": "an_toan_ky_thuat",
+    "text": "Khi chẩn đoán cần tuân thủ an toàn: tắt máy khi tháo giắc, tránh chập mạch, dùng cầu chì bảo vệ, cố định xe, tránh tiếp xúc bộ phận quay/nóng. Không đấu tắt bừa bãi trên mạch túi khí, ABS, Smart Key, tránh gây hư hỏng hoặc kích hoạt ngoài ý muốn."
+  },
+  {
+    "comment": "Câu hỏi người lái - chủ xe"
+  },
+  {
+    "source": "llm_auto",
+    "q": "Tại sao xe khó nổ buổi sáng?",
+    "a": "Khó nổ sáng thường do nhiệt độ thấp làm nhiên liệu bay hơi kém, bugì yếu, bơm xăng hồi chậm hoặc áp suất nhiên liệu rò. Cũng có thể do cảm biến nhiệt độ nước ECT báo sai, ECU phun không đủ nhiên liệu. Nên kiểm tra bugì, áp suất nhiên liệu và dữ liệu ECT."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Xe đang chạy bị giật, hụt ga thì do đâu?",
+    "a": "Thường do hòa khí sai: lọc gió bẩn, MAF/MAP bẩn, kim phun lệch lưu lượng hoặc áp suất nhiên liệu yếu. Ngoài ra bugì mòn, bobin yếu hoặc hút gió phụ cũng gây hụt ga. Kiểm tra fuel trim, áp suất nhiên liệu và tình trạng đánh lửa."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Đèn check engine sáng nhưng xe chạy bình thường có sao không?",
+    "a": "Xe vẫn chạy được nhưng ECU đã phát hiện bất thường. Nếu đèn nhấp nháy phải dừng ngay (misfire nặng). Nếu sáng liên tục thì nên đọc mã lỗi sớm để tránh hư hỏng lan rộng, nhất là lỗi hòa khí hoặc xúc tác."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Tại sao xe ra khói đen khi đạp ga mạnh?",
+    "a": "Khói đen là hòa khí đậm: kim phun bẩn, MAF báo sai, áp suất nhiên liệu cao hoặc lọc gió tắc. Cũng có thể do EGR kẹt hoặc cảm biến oxy hỏng. Kiểm tra fuel trim, MAF và áp suất phun."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Khói trắng liên tục có phải hư ron quy lát không?",
+    "a": "Khói trắng dai, mùi ngọt thường do nước vào buồng đốt: rò ron quy lát, nứt mặt máy hoặc két nước. Nếu chỉ trắng lúc nguội là hơi nước bình thường. Nên kiểm tra áp suất két, que thăm nhớt và coolant hao."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Xe tốn xăng hơn bình thường, nên kiểm tra gì?",
+    "a": "Kiểm tra fuel trim, MAF/MAP, cảm biến oxy, áp suất nhiên liệu và bugì. Lọc gió bẩn hoặc lốp non cũng làm tốn xăng. Quan sát cả nhiệt độ ECT vì cảm biến sai làm ECU giữ chế độ giàu."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Đèn ắc quy sáng khi đang chạy nghĩa là gì?",
+    "a": "Máy phát không nạp: đứt dây đai, tiết chế hỏng, diode máy phát lỗi hoặc dây mass kém. Khi đèn này sáng, xe chỉ chạy bằng bình; nếu tiếp tục chạy sẽ hết điện và tắt máy."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Xe rung khi dừng đèn đỏ?",
+    "a": "Thường do cao su chân máy yếu, bugì mòn, bướm ga bẩn hoặc hòa khí sai. Rung nhẹ khi bật tải (điều hòa) cũng do tải nặng và cầm chừng thấp."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Quạt két nước chạy liên tục có sao không?",
+    "a": "Có thể ECT báo nóng sai, relay quạt kẹt, hoặc nước làm mát thấp. Một số xe bật quạt liên tục khi ECU vào chế độ an toàn. Nên kiểm tra ECT, mức nước và nhiệt độ thực tế."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Smartkey lúc nhận lúc không?",
+    "a": "Thường do pin chìa yếu, anten nhận kém, nhiễu sóng hoặc BCM/SMK mất mass. Thử đổi pin, dùng chìa dự phòng và tránh để chìa gần thiết bị gây nhiễu."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Khi nào cần vệ sinh bướm ga?",
+    "a": "Khi xe khó nổ cầm chừng, vòng tua dao động, dễ tắt máy khi bật điều hòa. Bướm ga bẩn làm lượng khí bypass sai, ECU khó điều khiển cầm chừng."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Làm sao nhận biết bơm xăng yếu?",
+    "a": "Xe khó nổ, hụt ga, chết máy khi tải. Áp suất nhiên liệu thấp hoặc sụt nhanh khi tăng ga. Sau khi tắt máy áp suất tụt nhanh cũng là dấu hiệu."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Động cơ diesel dễ có khói đen vì sao?",
+    "a": "Do phun trực tiếp, nếu gió nạp thiếu hoặc nhiên liệu dư sẽ sinh khói đen. Nguyên nhân: lọc gió tắc, turbo yếu, kim phun bẩn hoặc EGR kẹt."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Dấu hiệu turbo hỏng?",
+    "a": "Kêu rít lớn, hao nhớt, khói xanh, xe rất ì và thiếu boost. Có thể thấy dầu trong đường nạp/xả nhiều bất thường."
+  },
+  {
+    "source": "llm_auto",
+    "q": "DPF bị tắc biểu hiện như thế nào?",
+    "a": "Xe ì, vòng tua không lên, tiêu hao tăng, đèn DPF sáng. Áp suất trước DPF cao và xe có thể giới hạn công suất."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Xe khó nổ khi nóng máy do đâu?",
+    "a": "Do áp suất nhiên liệu tụt, bugì yếu khi nóng, cảm biến ECT sai hoặc cảm biến CKP lỗi khi nhiệt cao."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Động cơ rung khi bật điều hòa?",
+    "a": "Do tải máy lạnh tăng, nếu bướm ga bẩn, bugì yếu hoặc chân máy kém thì rung sẽ rất rõ. ECU bù ga kém cũng gây rung."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Xe tôi bị rung khi bật điều hòa là do đâu?",
+    "a": "1) Ý nghĩa: Rung động cơ tăng lên khi bật điều hòa. 2) Nguyên nhân: Tải máy lạnh tăng đột ngột. Bướm ga bẩn, bugi yếu, chân máy kém. ECU bù ga không đủ. 3) Kiểm tra: Vệ sinh bướm ga, thay bugi nếu cần. Kiểm tra cao su chân máy. Đảm bảo ECU cập nhật phần mềm mới nhất."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Tại sao xe của tôi bị mất công suất khi bật đèn pha vào ban đêm?",
+    "a": "1) Ý nghĩa: Công suất động cơ giảm khi bật đèn pha, thường do hệ thống điện bị quá tải hoặc điện áp không ổn định. \n2) Nguyên nhân: Ắc quy yếu, không đủ cung cấp điện khi tải tăng. Máy phát điện (alternator) hoạt động kém, không sạc đủ. Dây điện hoặc mass bị lỏng, gây sụt áp. \n3) Kiểm tra: Đo điện áp ắc quy khi tắt và bật đèn. Nếu sụt áp nhiều (dưới 12V), kiểm tra ắc quy và máy phát. Kiểm tra dây mass và các kết nối điện. Đo dòng điện tiêu thụ của đèn pha."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Xe của tôi bị rung nhẹ khi chạy ở tốc độ 60–70 km/h nhưng lại hết rung khi giảm ga, nguyên nhân có thể nằm ở đâu?",
+    "a": "1) Ý nghĩa: Rung xe ở tốc độ nhất định, hết khi giảm ga, có thể do mất cân bằng động học. \n2) Nguyên nhân: Lốp không cân bằng, mâm xe bị biến dạng, hoặc trục các-đăng (nếu xe dẫn động cầu sau) bị lỗi. \n3) Kiểm tra: Kiểm tra và cân bằng động lốp. Kiểm tra mâm xe bằng mắt thường hoặc trên máy cân bằng động. Kiểm tra trục các-đăng và các khớp nối."
+  },
+  {
+    "source": "llm_auto",
+    "q": "chống rung",
+    "a": "1) Ý nghĩa: Chống rung là giảm thiểu các dao động không mong muốn từ động cơ, hệ thống treo hoặc thân xe. \n2) Nguyên nhân: Có thể do cao su chân máy hỏng, hệ thống treo yếu, lốp không cân bằng hoặc động cơ đốt không đều. \n3) Kiểm tra nhanh: Xem xét cao su chân máy, cân bằng động lốp, kiểm tra bugi và cuộn lửa nếu rung động cơ rõ."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Bạn có biết các hãng xe nổi tiếng hiện nay là gì không",
+    "a": "Chào bạn, tôi là SuSu, trợ lý phân tích kỹ thuật ô tô. Câu hỏi của bạn về \"các hãng xe nổi tiếng hiện nay\" không thuộc chuyên môn của tôi. Tôi được thiết kế để hỗ trợ bạn về các vấn đề kỹ thuật chuyên sâu của xe hơi, như chẩn đoán"
+  },
+  {
+    "source": "llm_auto",
+    "q": "các mã lỗi phổ biến trong xe là gì",
+    "a": "Chào bạn, các mã lỗi phổ biến trên ô tô thường là mã OBD-II, bắt đầu"
+  },
+  {
+    "source": "llm_auto",
+    "q": "các mã lỗi liên quan đến ô tô",
+    "a": "Chào bạn, tôi là SuSu, trợ lý chẩn đoán ô tô. Các mã lỗi trên ô tô (DTCs - Diagnostic Trouble Codes)"
+  },
+  {
+    "source": "llm_auto",
+    "q": "Xe tôi đang thương hệ thống đánh lửa tôi nên làm cách nào",
+    "a": "Chào bạn, SuSu đây. Vấn đề hệ thống đánh lửa là nguyên nhân phổ biến gây ra hiện tượng xe khó khởi động, nổ không"
+  },
+  {
+    "source": "llm_auto",
+    "q": "Xe tôi đang hư hệ thống đánh lửa tôi nên làm thế nào để sửa",
+    "a": "Chào bạn, SuSu đây. Khi hệ thống đánh lửa gặp vấn đề, xe bạn thường khó khởi động, chạy giật cục, hoặc"
+  },
+  {
+    "source": "llm_auto",
+    "q": "xe của tôi hiện tại như thế nào",
+    "a": "Chào bạn, SuSu đây. Để có thể phân tích tình trạng xe của bạn, tôi cần thêm thông tin cụ thể về những gì bạn"
+  },
+  {
+    "source": "llm_auto",
+    "q": "trường hợp xe Tôi đang chạy giữa đường bị hư thì nên làm thế nào",
+    "a": "Chào bạn, SuSu đây. Chúc bạn một buổi chiều vui vẻ! Khi xe bạn gặp sự"
+  },
+  {
+    "source": "llm_auto",
+    "q": "Xe tôi đang bị chết máy giữa đường",
+    "a": "Chào bạn, SuSu đây. Chúc bạn một buổi chiều vui vẻ! 1) Tóm tắt: Xe chết máy giữa đường là một tình huống nghiêm trọng, có thể do nhiều nguyên nhân từ hệ thống nhiên liệu, đánh lửa, điện hoặc cơ khí. 2) Chỉ số chính: RPM: chưa có dữ liệu Speed: chưa có"
+  },
+  {
+    "source": "llm_auto",
+    "q": "xe của tôi hiện tại không chạy được",
+    "a": "Chào bạn, tôi là SuSu, trợ lý phân tích kỹ thuật ô tô. 1) Tóm"
+  },
+  {
+    "source": "llm_auto",
+    "q": "Tại sao xe của tôi không nổ máy được",
+    "a": "Chào bạn, tôi là SuSu, trợ lý phân tích kỹ thuật ô tô. 1) Tóm tắt: Xe không nổ máy có thể do nhiều nguyên nhân, thường liên quan đến hệ thống khởi động, nhiên liệu, đánh lửa hoặc các cảm biến quan trọng. 2) Chỉ số chính: Chưa có dữ liệu OBD-II được cung cấp. 3) DTC / Bất thường: Chưa có mã lỗi (DTC) hoặc bất thường nào được cung cấp. 4) Gợi ý kiểm tra: Ki"
+  },
+  {
+    "source": "llm_auto",
+    "q": "tôi không thể khởi động xe máy được",
+    "a": "Chào bạn, tôi là SuSu, trợ lý phân tích kỹ thuật ô tô. 1) Tóm tắt: Xe không thể khởi động là một vấn đề phổ biến, thường liên quan đến hệ thống khởi động, hệ thống nhiên liệu, hệ thống đánh lửa hoặc các cảm biến quan trọng. 2) Chỉ số chính: Chưa có dữ liệu OBD-II được cung cấp. 3) DTC / Bất thường: Chưa có mã lỗi (DTC) hoặc bất thường nào được cung cấp. 4) Gợi ý kiểm tra: Kiểm tra ắc quy: Đảm bảo ắc quy đủ điện và các cực nối không bị lỏng, oxy hóa. Kiểm tra hệ thống khởi động: Lắng nghe tiếng động cơ đề có quay không. Nếu không, kiểm tra củ đề (motor khởi động) và rơ-le đề. Kiểm tra nhiên liệu: Đảm bảo xe có đủ xăng và bơm nhiên liệu hoạt động (có thể nghe tiếng bơm khi bật khóa điện). Kiểm tra hệ thống đánh lửa: Kiểm tra bugi và cuộn dây đánh lửa xem có tia lửa điện không. Kiểm tra các cảm biến: Một số cảm biến như cảm biến trục khuỷu (Crankshaft Position Sensor) hỏng có thể ngăn xe khởi động. Kiểm tra hệ thống an ninh (Immobilizer): Đảm bảo chìa khóa được nhận diện đúng."
+  },
+  {
+    "source": "llm_auto",
+    "q": "xe bị nổ không đều lúc mới đề là do đâu",
+    "a": "Chào bạn, SuSu đây. Hiện tượng xe nổ không đều lúc mới đề thường là dấu hiệu của quá trình đốt cháy nhiên liệu không ổn định ở một hoặc nhiều xi-lanh, đặc biệt khi động cơ còn nguội. 1) Tóm tắt: Xe nổ không đều khi mới khởi động thường do lỗi ở hệ thống đánh lửa, hệ thống nhiên liệu hoặc cảm biến động cơ, dẫn đến quá trình đốt cháy không đồng bộ. 2) Chỉ số chính: Chưa có dữ liệu OBD-II. Nếu có, cần kiểm tra các chỉ số như: RPM (Vòng tua máy): Để đánh giá độ ổn định của động cơ khi nổ. ECT (Nhiệt độ nước làm mát): Đảm bảo cảm biến báo đúng giá trị cho ECU để điều chỉnh lượng phun nhiên liệu phù hợp khi khởi động nguội. Fuel Pressure (Áp suất nhiên liệu): Đảm bảo áp suất đủ và ổn định. Short/Long Term Fuel Trim: Để xem ECU có đang phải bù trừ nhiên liệu quá mức không. 3) DTC / Bất thường: Chưa có dữ liệu DTC. Các mã lỗi thường gặp liên quan đến hiện tượng này có thể là P030x (Misfire ở xi-lanh x), P0171/"
+  },
+  {
+    "comment": "Câu hỏi kỹ thuật viên – chẩn đoán"
+  },
+  {
+    "source": "llm_auto",
+    "q": "Nhấn đề không phản ứng gì, chẩn đoán từ đâu?",
+    "a": "Kiểm tra ắc quy, cầu chì đề, rơ-le đề và nguồn vào mô tơ đề. Đo điện áp khi xoay chìa, tìm điểm sụt áp. Nếu mọi thứ tốt mà đề vẫn không quay, khả năng cao hỏng mô tơ đề hoặc mass thân xe."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Đề quay yếu nhưng bình còn tốt?",
+    "a": "Có thể dây mass lỏng, rơ-le đề cháy tiếp điểm hoặc mô tơ đề kẹt cơ khí. Đo sụt áp trên dây nguồn và mass để xác định điểm lỗi."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Máy phát nạp dưới 13V thì sao?",
+    "a": "Dây đai trượt, tiết chế hỏng, diode cháy hoặc mass kém. Kiểm tra điện áp không tải và có tải, đo dòng máy phát và kiểm tra dây tiếp xúc."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Làm sao khoanh vùng misfire P0300?",
+    "a": "Quan sát misfire counter, fuel trim và dạng sóng O2. Đổi chéo bugì/bobin, kiểm tra rò chân không, đo áp suất nén và xem sự thay đổi theo xy lanh."
+  },
+  {
+    "source": "llm_auto",
+    "q": "P0171 mà áp suất nhiên liệu bình thường thì sao?",
+    "a": "Thường do hút gió phụ sau MAF, MAF bẩn hoặc ống chân không rò. Kiểm tra ống nạp, bơm hơi tìm điểm rò và vệ sinh MAF."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Làm sao phân biệt kim phun rò và bơm yếu?",
+    "a": "Bơm yếu → áp suất thấp toàn hệ thống. Kim phun rò → áp suất tụt nhanh sau khi tắt máy, fuel trim âm, mùi xăng mạnh khi khởi động."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Dấu hiệu xúc tác tắc?",
+    "a": "Xe ì, nhiệt độ tăng, MAP cao khi ga lớn, O2 downstream dao động bất thường. Đo áp suất ngược ống xả để xác nhận."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Khói đen, trắng, xanh khác nhau thế nào?",
+    "a": "Đen: hòa khí đậm. Trắng liên tục: nước vào buồng đốt. Xanh: dầu lọt buồng đốt. Dựa vào fuel trim, mức nước làm mát và áp suất nén để khoanh vùng."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Quy trình đọc mã lỗi đúng?",
+    "a": "Đọc mã → xem freeze frame → xem dữ liệu hiện hành → tái hiện triệu chứng → đo kiểm theo từng hệ thống → xác nhận trước khi thay linh kiện."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Lỗi CAN Uxxxx kiểm tra thế nào?",
+    "a": "Kiểm tra mass, nguồn module, đo trở kháng CAN, tìm đoạn dây đứt/ngắn mạch. Dùng sơ đồ mạng CAN để cô lập module gây nhiễu."
+  },
+  {
+    "source": "llm_auto",
+    "q": "P0172 là lỗi gì?",
+    "a": "P0172 là hòa khí đậm ở bank 1. Nguyên nhân: kim phun rò, áp suất nhiên liệu quá cao, MAF báo thấp, cảm biến oxy hỏng, lọc gió quá bẩn. Kiểm tra fuel trim âm lớn, mùi xăng, áp suất phun và tình trạng kim phun."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Fuel trim dương cao nghĩa là gì?",
+    "a": "Fuel trim dương cao nghĩa là ECU đang phải bù thêm nhiên liệu vì cảm nhận hòa khí nghèo. Thường do hút gió phụ, MAF đo thiếu, áp suất nhiên liệu thấp hoặc rò rỉ trước O2. Cần kiểm tra rò gió, MAF và áp suất phun."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Fuel trim âm cao nghĩa là gì?",
+    "a": "Fuel trim âm cao nghĩa là ECU liên tục giảm lượng phun vì hòa khí đang đậm. Nguyên nhân: kim phun rò, áp suất nhiên liệu cao, MAF báo dư, lọc gió cực sạch nhưng bị sửa đổi. Nên kiểm tra áp suất phun và tình trạng kim phun."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Làm sao nhận biết bơm xăng yếu?",
+    "a": "Bơm xăng yếu gây khó nổ, hụt ga, chết máy khi tải. Khi đo, áp suất nhiên liệu thấp hoặc sụt nhiều khi tăng ga. Sau khi tắt máy, áp suất tụt nhanh cũng gợi ý rò trong hệ thống."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Tại sao động cơ diesel dễ có khói đen?",
+    "a": "Động cơ diesel phun trực tiếp, nếu phun quá nhiều nhiên liệu hoặc không khí nạp thiếu sẽ sinh khói đen. Nguyên nhân: lọc gió tắc, turbo yếu, kim phun bẩn, EGR kẹt hoặc map sai. Cần kiểm tra áp suất boost và lượng phun."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Vai trò của turbo tăng áp là gì?",
+    "a": "Turbo dùng khí xả quay turbine để nén thêm không khí vào động cơ, tăng công suất và hiệu suất. Nếu turbo yếu hoặc rò đường ống nạp, xe sẽ ì, khó đạt tải cao và có thể báo lỗi áp suất nạp thấp."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Dấu hiệu turbo hỏng là gì?",
+    "a": "Turbo hỏng thường kêu rít, rơ lớn, hao nhớt, khói xanh đậm và thiếu boost. Có thể thấy dầu trong ống nạp/xả nhiều bất thường. Cần kiểm tra khe hở trục, cánh và rò dầu."
+  },
+  {
+    "source": "llm_auto",
+    "q": "DPF là gì?",
+    "a": "DPF là bộ lọc hạt bụi (Diesel Particulate Filter) dùng để giữ muội than trong khí xả diesel. Khi đầy, ECU sẽ tiến hành tái sinh DPF bằng cách tăng nhiệt độ khí xả. Nếu tái sinh không thành công, xe sẽ yếu, báo lỗi và có thể giới hạn công suất."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Dấu hiệu DPF bị tắc?",
+    "a": "Xe ì, vòng tua khó lên, đèn cảnh báo DPF sáng, tiêu hao nhiên liệu tăng. Áp suất trước DPF tăng cao. Cần kiểm tra điều kiện tái sinh, cảm biến áp suất DPF và tình trạng chạy đường dài của xe."
+  },
+  {
+    "source": "llm_auto",
+    "q": "EGR có tác dụng gì?",
+    "a": "EGR đưa một phần khí xả quay lại buồng nạp để giảm nhiệt cháy, giảm NOx. EGR kẹt mở gây hụt ga, rung; kẹt đóng làm tăng nhiệt, NOx và có thể gây gõ máy."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Cảm biến oxy hỏng gây hậu quả gì?",
+    "a": "Cảm biến oxy hỏng làm ECU tính sai hòa khí, gây chạy đậm hoặc nghèo. Lâu dài làm hư xúc tác và tăng tiêu hao nhiên liệu."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Khi nào cần đo áp suất nén động cơ?",
+    "a": "Khi xe khó nổ, misfire, hao nhớt hoặc nghi ngờ xéc-măng, xupap mòn. Đo nén phân biệt lỗi cơ khí với lỗi đánh lửa hoặc nhiên liệu."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Tại sao dây mass rất quan trọng?",
+    "a": "Mass lỏng làm tín hiệu cảm biến sai, điện áp dao động, ECU lỗi hàng loạt. Đây là bước kiểm tra cơ bản khi chẩn đoán điện."
+  },
+  {
+    "source": "llm_auto",
+    "q": "ABS hoạt động như thế nào?",
+    "a": "ABS dùng cảm biến tốc độ bánh xe để chống bó cứng khi phanh, giữ xe ổn định và vẫn điều khiển được hướng lái."
+  },
+  {
+    "source": "llm_auto",
+    "q": "ESP hay ESC là gì?",
+    "a": "ESP/ESC là hệ thống cân bằng điện tử. ECU can thiệp phanh từng bánh và giảm công suất khi xe trượt để giữ ổn định."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Khi đèn ABS sáng có nguy hiểm không?",
+    "a": "Phanh cơ bản vẫn hoạt động nhưng có thể khóa bánh khi phanh mạnh. Nên kiểm tra cảm biến ABS, dây và vòng từ sớm."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Hộp số tự động trễ số có thể do đâu?",
+    "a": "Do dầu số bẩn/thiếu, solenoid kẹt, cảm biến tốc độ hộp số sai hoặc mòn lá côn. Cần kiểm tra mức dầu và đọc TCM."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Khi nào cần dùng oscilloscope thay vì chỉ đọc OBD?",
+    "a": "Khi cần xem dạng sóng CKP, CMP, đánh lửa, kim phun hoặc CAN để phát hiện nhiễu, mất răng, sai lệch tín hiệu."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Nếu dạng sóng cảm biến CKP bị méo ở tốc độ cầm chừng nhưng cảm biến vẫn có tín hiệu, kỹ thuật viên cần kiểm tra bước nào đầu tiên?",
+    "a": "1) Ý nghĩa: Dạng sóng CKP méo có thể gây sai lệch thời điểm đánh lửa/phun xăng, ảnh hưởng đến hoạt động động cơ. \n2) Nguyên nhân: Cảm biến CKP bị lỗi, đĩa xung (rotor) bị mòn/hư hỏng, hoặc nhiễu điện từ. \n3) Kiểm tra: Kiểm tra khe hở và tình trạng vật lý của cảm biến CKP, kiểm tra đĩa xung, kiểm tra dây điện và giắc kết nối."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Tại sao khi đạp ga nhẹ thì động cơ phản hồi chậm nhưng khi đạp mạnh lại lên tua nhanh, và điều này liên quan đến cảm biến nào?",
+    "a": "1) Ý nghĩa: Phản hồi ga chậm khi đạp nhẹ, nhanh khi đạp mạnh, cho thấy vấn đề ở bướm ga hoặc hệ thống nhiên liệu. \n2) Nguyên nhân: Cảm biến vị trí bướm ga (TPS) hoặc cảm biến lưu lượng khí nạp (MAF) có thể bị lỗi, hoặc kim phun bị nghẹt. \n3) Kiểm tra: Đọc thông số TPS và MAF bằng máy chẩn đoán, kiểm tra kim phun và áp suất nhiên liệu."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Khi tín hiệu cảm biến MAP dao động bất thường ở chế độ không tải, cần kiểm tra những gì trước?",
+    "a": "1) Ý nghĩa: MAP dao động gây sai lệch lượng khí nạp, ảnh hưởng đến tỉ lệ hòa khí và làm động cơ chạy không ổn định. \n2) Nguyên nhân: Rò rỉ chân không, cảm biến MAP bị lỗi, hoặc dây điện/giắc cắm bị lỏng/hỏng. \n3) Kiểm tra nhanh: Kiểm tra ống chân không và cổ hút, đo điện áp cảm biến MAP, kiểm tra dây và giắc cắm."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Fuel trim dương cao nhưng cảm biến oxy vẫn hoạt động bình thường thì cần kiểm tra những gì tiếp theo?",
+    "a": "1) Fuel trim dương cao nghĩa là ECU đang cố gắng làm đậm hòa khí, dù O2S báo bình thường. \n2) Nguyên nhân có thể là do thiếu nhiên liệu (áp suất thấp, kim phun tắc) hoặc thừa gió (hút gió ngoài, MAF sai). \n3) Kiểm tra áp suất nhiên liệu, rò rỉ chân không, và so sánh thông số MAF với giá trị tiêu chuẩn."
+  },
+  {
+    "source": "llm_auto",
+    "q": "P1072",
+    "a": "Chào bạn, đây là phân tích lỗi P1072: \n1) Lỗi P1072 báo hiệu hệ thống nhiên liệu đang bị nghèo xăng (lean) ở chế độ không tải, tức là tỉ lệ xăng/gió không cân đối. \n2) Nguyên nhân thường do cảm biến oxy bị lỗi, van PCV hỏng, hoặc rò rỉ chân không. \n3) Kiểm tra nhanh bằng cách xem dữ liệu cảm biến oxy, kiểm tra ống chân không và van PCV."
+  },
+  {
+    "comment": "Câu hỏi kiến thức tổng quan – đồ án / giảng viên"
+  },
+  {
+    "source": "llm_auto",
+    "q": "Ý nghĩa đề tài SuSu là gì?",
+    "a": "SuSu giúp người dùng và kỹ thuật viên hiểu mã lỗi OBD, xem dữ liệu cảm biến và nhận gợi ý sửa chữa dựa trên AI. Mục tiêu là rút ngắn thời gian chẩn đoán và hỗ trợ người không chuyên."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Vì sao chọn Python để phát triển?",
+    "a": "Python có thư viện phong phú: Tkinter, OBD, requests, TTS/STT và AI API. Giúp phát triển nhanh, dễ bảo trì và phù hợp với đồ án sinh viên."
+  },
+  {
+    "source": "llm_auto",
+    "q": "SuSu phân biệt lệnh tiện ích và câu hỏi kỹ thuật như thế nào?",
+    "a": "Hệ thống ưu tiên nhận diện từ khóa tiện ích trước: thời tiết, tin tức, dẫn đường, nhạc… Nếu không khớp lệnh nào thì mới gửi sang AI phân tích kỹ thuật."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Tại sao phải khóa mic khi SuSu đang nói?",
+    "a": "Để tránh loa lọt vào mic tạo vòng lặp âm và làm STT nhận sai. Đồng thời giúp trải nghiệm tự nhiên: SuSu nói xong người dùng mới nói."
+  },
+  {
+    "source": "llm_auto",
+    "q": "RAG trong SuSu hoạt động thế nào?",
+    "a": "RAG lấy các đoạn tài liệu kỹ thuật liên quan từ knowledge.json rồi ghép cùng dữ liệu OBD vào prompt. Nhờ vậy AI trả lời chính xác, không bịa."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Tại sao phải thay dầu hộp số định kỳ?",
+    "a": "Dầu hộp số vừa bôi trơn, vừa truyền lực và làm mát. Theo thời gian, dầu bị ôxy hóa, nhiễm mạt kim loại. Không thay sẽ làm mòn bơm dầu, solenoid, lá côn và giảm tuổi thọ hộp số."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Tại sao không nên xóa mã lỗi trước khi lưu lại dữ liệu?",
+    "a": "Vì mã lỗi và freeze frame là dấu vết quan trọng để hiểu điều kiện xe lúc lỗi xảy ra. Xóa trước khi phân tích sẽ mất dữ liệu, khó chẩn đoán chính xác và có thể làm lỗi xuất hiện lại."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Freeze frame trong OBD dùng để làm gì?",
+    "a": "Freeze frame lưu lại trạng thái động cơ (RPM, nhiệt độ, tải, tốc độ...) tại thời điểm lỗi được ghi. Nó giúp kỹ thuật viên biết xe đang hoạt động trong điều kiện nào khi lỗi xảy ra, từ đó chẩn đoán đúng hơn."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Anh hãy giải thích vai trò của hệ thống EGR đối với việc giảm phát thải NOx trong động cơ đốt trong?",
+    "a": "1) EGR (Exhaust Gas Recirculation) giảm NOx bằng cách đưa một phần khí xả trở lại buồng đốt, làm giảm nhiệt độ cháy. \n2) Van EGR bị kẹt (mở hoặc đóng), đường ống EGR bị tắc nghẽn, hoặc cảm biến/ECU điều khiển EGR gặp trục trặc là các nguyên nhân thường gặp. \n3) Kiểm tra van EGR bằng cách quan sát trực tiếp hoặc dùng máy chẩn đoán để kiểm tra hoạt động và các thông số liên quan."
+  },
+  {
+    "source": "llm_auto",
+    "q": "mã lỗi",
+    "a": "Vui lòng cung cấp mã lỗi cụ thể để tôi có thể phân tích và đưa ra gợi ý kiểm tra/sửa chữa phù hợp.\nVD: P0100, P0300, P0420,..."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Các câu lệnh",
+    "a": "Dưới đây là các câu lệnh sử dụng:\nBạn nói 'Thông tin sinh viên' để hiện thị thông tin của sinh viên thực hiện đề tài\nBạn nói 'Hôm này là ngày bao nhiêu' hoặc 'Mấy giờ' để hiện thị thông tin ngày tháng năm và giờ Việt Nam\nBạn nói 'Thời tiết + tên tỉnh' hoặc 'Thời tiết 63 tỉnh' để hiển thị thời tiết của tình thành đó. Thí dụ: Thời tiết Hồ Chí Minh\nBạn nói 'Tin tức' để truy cập vào báo chính phủ Việt Nam\nBạn nói 'Phát nhạc' để chọn nhạc\nBạn nói 'Chỉ đường' để truy tìm địa chỉ muốn đến\nBạn nói 'Tình trạng xe' hoặc 'Kết nối OBD' để truy cập đến giao diện hiển thị thông tin từ các cảm biến của xe\nBạn nói 'Tạm biệt' để dừng chương trình"
+  },
+  {
+    "source": "llm_auto",
+    "q": "hello",
+    "a": "Chào bạn, rất vui được hỗ trợ."
+  },
+  {
+    "source": "llm_auto",
+    "q": "hi",
+    "a": "Chào bạn, rất vui được hỗ trợ."
+  },
+  {
+    "source": "llm_auto",
+    "q": "xin chào SuSu",
+    "a": "Chào bạn, rất vui được hỗ trợ."
+  },
+  {
+    "source": "llm_auto",
+    "q": "xin chào",
+    "a": "Chào bạn, rất vui được hỗ trợ."
+  },
+  {
+    "source": "llm_auto",
+    "q": "xin chào bạn",
+    "a": "Chào bạn, rất vui được hỗ trợ."
+  },
+  {
+    "source": "llm_auto",
+    "q": "chào bạn",
+    "a": "Chào bạn, rất vui được hỗ trợ."
+  },
+  {
+    "source": "llm_auto",
+    "q": "chào SuSu",
+    "a": "Chào bạn, rất vui được hỗ trợ."
+  },
+  {
+    "source": "llm_auto",
+    "q": "bạn là ai",
+    "a": "Tôi là SuSu, trợ lý ảo phân tích kỹ thuật xe."
+  },
+  {
+    "source": "llm_auto",
+    "q": "bạn là gì",
+    "a": "Tôi là SuSu, trợ lý ảo phân tích kỹ thuật xe."
+  },
+  {
+    "source": "llm_auto",
+    "q": "Lê Quốc Bảo",
+    "a": "Lê Quốc Bảo, biệt danh: 'Bảo Chay', MSSV: 21075561 - Là người phát triển nên SuSu á"
+  },
+  {
+    "source": "llm_auto",
+    "q": "Lâm Gia Phú",
+    "a": "Lâm Gia Phú, biệt danh: 'Phú Lâm', MSSV: 21075561 - Là người phát triển nên SuSu á"
+  },
+  {
+    "source": "llm_auto",
+    "q": "bạn ra đời vào lúc nào",
+    "a": "SuSu được phát triển từ 05/08/2025, chính thức ra đời từ ngày 26/08/2025"
+  },
+  {
+    "source": "llm_auto",
+    "q": "Bạn được phát triển như nào",
+    "a": "SuSu được phát triển từ 05/08/2025, chính thức ra đời từ ngày 26/08/2025"
+  },
+  {
+    "source": "llm_auto",
+    "q": "Bạn được viết bằng ngôn ngữ gì",
+    "a": "SuSu được viết bằng ngôn ngữ Python kết hợp cùng Thingspeak và chuẩn giao tiếp OBD-II"
+  },
+  {
+    "source": "llm_auto",
+    "q": "Quá trình hình thành",
+    "a": "SuSu được phát triển từ 05/08/2025, chính thức ra đời từ ngày 26/08/2025. SuSu được viết bằng ngôn ngữ Python kết hợp cùng Thingspeak và chuẩn giao tiếp OBD-II"
+  },
+  {
+    "source": "llm_auto",
+    "q": "obd-ii là gì",
+    "a": "Chào bạn, SuSu đây! 1) Tóm tắt: OBD-II (On-Board Diagnostics II) là một tiêu chuẩn chẩn đoán trên xe ô tô, cho phép đọc các mã lỗi, dữ liệu tức thời của động cơ và các thông số tại thời điểm xảy ra lỗi (khung đóng băng). 2) Chỉ số chính: Chưa có dữ liệu OBD-II được cung cấp. 3) DTC / Bất thường: Chưa có mã lỗi (DTC) hoặc bất thường nào được cung cấp. 4) Gợi ý kiểm tra: Sử dụng thiết bị đọc lỗi OBD-II (máy quét OBD-II) để kết nối với cổng chẩn đoán của xe. Đọc các mã lỗi (DTC) nếu đèn báo lỗi động cơ (MIL) sáng. Xem dữ liệu tức thời (live data) như RPM, tốc độ, nhiệt độ nước làm mát, điện áp ắc quy, tải động cơ để đánh giá hoạt động. Kiểm tra khung đóng băng (freeze frame data) để biết các thông số khi lỗi xảy ra. Tham khảo tài liệu kỹ thuật của xe để hiểu rõ hơn về các thông số và mã lỗi cụ thể."
+  },
+  {
+    "comment": "Câu hỏi chung về SuSu – thông tin hệ thống"
+  },
+  {
+    "source": "llm_auto",
+    "q": "obd-ii là gì",
+    "a": "Chào bạn, SuSu đây! 1) Tóm tắt: OBD-II (On-Board Diagnostics II) là một tiêu chuẩn chẩn đoán trên xe ô tô, cho phép đọc các mã lỗi, dữ liệu tức thời của động cơ và các thông số tại thời điểm xảy ra lỗi (khung đóng băng). 2) Chỉ số chính: Chưa có dữ liệu OBD-II được cung cấp. 3) DTC / Bất thường: Chưa có mã lỗi (DTC) hoặc bất thường nào được cung cấp. 4) Gợi ý kiểm tra: Sử dụng thiết bị đọc lỗi OBD-II (máy quét OBD-II) để kết nối với cổng chẩn đoán của xe. Đọc các mã lỗi (DTC) nếu đèn báo lỗi động cơ (MIL) sáng. Xem dữ liệu tức thời (live data) như RPM, tốc độ, nhiệt độ nước làm mát, điện áp ắc quy, tải động cơ để đánh giá hoạt động. Kiểm tra khung đóng băng (freeze frame data) để biết các thông số khi lỗi xảy ra. Tham khảo tài liệu kỹ thuật của xe để hiểu rõ hơn về các thông số và mã lỗi cụ thể."
+  }
+]

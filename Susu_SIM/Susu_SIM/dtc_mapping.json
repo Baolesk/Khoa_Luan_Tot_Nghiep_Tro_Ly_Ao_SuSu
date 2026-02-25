@@ -1,0 +1,195 @@
+{
+  "P0300": {
+    "system": "Động cơ - Đánh lửa",
+    "description": "Đánh lửa sai ngẫu nhiên nhiều xy lanh",
+    "conditions": [
+      "ECU phát hiện tốc độ trục khuỷu dao động bất thường",
+      "Xảy ra khi động cơ đang chạy"
+    ],
+    "possible_causes": [
+      "Bobin đánh lửa yếu hoặc hỏng",
+      "Bugi mòn, bẩn",
+      "Kim phun phun không đều",
+      "Hòa khí không ổn định"
+    ],
+    "related_pids": ["RPM", "Engine Load", "Coolant Temp"],
+    "repair_guidance": [
+      "Kiểm tra và thay bugi",
+      "Đo bobin đánh lửa",
+      "Kiểm tra kim phun"
+    ],
+    "severity": "Nghiêm trọng"
+  },
+
+  "P0171": {
+    "system": "Nhiên liệu - Khí nạp",
+    "description": "Hòa khí nghèo (Bank 1)",
+    "conditions": [
+      "Fuel trim dương kéo dài",
+      "Xảy ra ở chế độ tải nhẹ"
+    ],
+    "possible_causes": [
+      "Hở đường ống nạp",
+      "Cảm biến MAF bẩn",
+      "Áp suất nhiên liệu thấp"
+    ],
+    "related_pids": ["Engine Load", "Intake Manifold Pressure", "RPM"],
+    "repair_guidance": [
+      "Kiểm tra đường ống chân không",
+      "Vệ sinh cảm biến MAF",
+      "Đo áp suất nhiên liệu"
+    ],
+    "severity": "Trung bình"
+  },
+
+  "P0100": {
+    "system": "Cảm biến lưu lượng khí (MAF)",
+    "description": "Lỗi mạch cảm biến MAF",
+    "conditions": [
+      "ECU không nhận tín hiệu hợp lệ từ MAF"
+    ],
+    "possible_causes": [
+      "MAF bẩn hoặc hỏng",
+      "Đứt dây tín hiệu",
+      "Giắc cắm lỏng"
+    ],
+    "related_pids": ["Engine Load", "RPM"],
+    "repair_guidance": [
+      "Vệ sinh cảm biến MAF",
+      "Kiểm tra dây và giắc cắm",
+      "Thay cảm biến nếu cần"
+    ],
+    "severity": "Trung bình"
+  },
+
+  "P0105": {
+    "system": "Cảm biến áp suất đường ống nạp (MAP)",
+    "description": "Lỗi mạch cảm biến MAP",
+    "conditions": [
+      "Áp suất đo được không phù hợp với tốc độ động cơ"
+    ],
+    "possible_causes": [
+      "Cảm biến MAP hỏng",
+      "Hở ống chân không",
+      "Nguồn cấp không ổn định"
+    ],
+    "related_pids": ["Intake Manifold Pressure", "RPM"],
+    "repair_guidance": [
+      "Kiểm tra ống chân không",
+      "Đo điện áp cảm biến MAP",
+      "Thay cảm biến nếu sai"
+    ],
+    "severity": "Trung bình"
+  },
+
+  "P0115": {
+    "system": "Hệ thống làm mát",
+    "description": "Lỗi mạch cảm biến nhiệt độ nước làm mát",
+    "conditions": [
+      "Giá trị nhiệt độ không hợp lý"
+    ],
+    "possible_causes": [
+      "Cảm biến ECT hỏng",
+      "Đứt dây tín hiệu",
+      "Giắc tiếp xúc kém"
+    ],
+    "related_pids": ["Coolant Temp"],
+    "repair_guidance": [
+      "Đo điện trở cảm biến ECT",
+      "Kiểm tra dây dẫn",
+      "Thay cảm biến"
+    ],
+    "severity": "Trung bình"
+  },
+
+  "P0128": {
+    "system": "Hệ thống làm mát",
+    "description": "Nhiệt độ động cơ không đạt mức yêu cầu",
+    "conditions": [
+      "Động cơ lên nhiệt chậm bất thường"
+    ],
+    "possible_causes": [
+      "Van hằng nhiệt kẹt mở",
+      "Cảm biến nhiệt độ sai"
+    ],
+    "related_pids": ["Coolant Temp", "Ambient Temp"],
+    "repair_guidance": [
+      "Kiểm tra van hằng nhiệt",
+      "So sánh nhiệt độ môi trường và nước làm mát"
+    ],
+    "severity": "Nhẹ"
+  },
+
+  "P0120": {
+    "system": "Bướm ga / Cảm biến vị trí",
+    "description": "Lỗi mạch cảm biến vị trí bướm ga (TPS)",
+    "conditions": [
+      "Tín hiệu TPS không tuyến tính"
+    ],
+    "possible_causes": [
+      "TPS mòn",
+      "Dây tín hiệu chập chờn"
+    ],
+    "related_pids": ["Throttle Position", "RPM"],
+    "repair_guidance": [
+      "Kiểm tra tín hiệu TPS",
+      "Vệ sinh hoặc thay TPS"
+    ],
+    "severity": "Trung bình"
+  },
+
+  "P0220": {
+    "system": "Bướm ga điện tử",
+    "description": "Lỗi mạch TPS phụ",
+    "conditions": [
+      "Hai tín hiệu TPS không đồng bộ"
+    ],
+    "possible_causes": [
+      "TPS phụ lỗi",
+      "Bướm ga điện tử bẩn"
+    ],
+    "related_pids": ["Throttle Position"],
+    "repair_guidance": [
+      "Kiểm tra bướm ga điện tử",
+      "Hiệu chỉnh hoặc thay TPS"
+    ],
+    "severity": "Trung bình"
+  },
+
+  "P0351": {
+    "system": "Đánh lửa",
+    "description": "Lỗi mạch bobin đánh lửa xy lanh 1",
+    "conditions": [
+      "ECU phát hiện dòng bobin bất thường"
+    ],
+    "possible_causes": [
+      "Bobin hỏng",
+      "Dây điều khiển đứt"
+    ],
+    "related_pids": ["RPM"],
+    "repair_guidance": [
+      "Đo bobin đánh lửa",
+      "Thay bobin lỗi"
+    ],
+    "severity": "Nghiêm trọng"
+  },
+
+  "U0100": {
+    "system": "Mạng CAN",
+    "description": "Mất liên lạc với ECU động cơ",
+    "conditions": [
+      "ECU không nhận phản hồi CAN"
+    ],
+    "possible_causes": [
+      "Lỗi mạng CAN",
+      "Nguồn ECU không ổn định"
+    ],
+    "related_pids": [],
+    "repair_guidance": [
+      "Kiểm tra nguồn ECU",
+      "Đo điện trở CAN-H/CAN-L"
+    ],
+    "severity": "Nghiêm trọng"
+  }
+}
+

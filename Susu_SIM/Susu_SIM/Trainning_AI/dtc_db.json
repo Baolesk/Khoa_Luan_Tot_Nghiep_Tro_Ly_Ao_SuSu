@@ -1,0 +1,228 @@
+{
+  "P0100": {
+    "mo_ta": "Lỗi mạch cảm biến lưu lượng khí nạp (MAF).",
+    "nguyen_nhan": "Cảm biến bẩn hoặc hỏng, rò rỉ khí nạp, dây tín hiệu đứt hoặc chạm, nguồn cấp không ổn định.",
+    "huong_xu_ly": "Kiểm tra lọc gió, ống nạp, vệ sinh MAF, đo nguồn 5V và mass, kiểm tra dạng sóng/tín hiệu bằng máy chẩn đoán."
+  },
+  "P0101": {
+    "mo_ta": "Tín hiệu MAF ngoài dải hoạt động cho phép.",
+    "nguyen_nhan": "Rò khí sau MAF, MAF sai lệch, tắc nghẽn đường nạp, ECU nhận giá trị không phù hợp với tải/RPM.",
+    "huong_xu_ly": "Đối chiếu giá trị MAF theo RPM, kiểm tra rò khí, vệ sinh hoặc thay MAF, kiểm tra đường nạp."
+  },
+  "P0102": {
+    "mo_ta": "Tín hiệu MAF thấp.",
+    "nguyen_nhan": "Đứt dây, chạm mass, MAF yếu, lọc gió nghẹt.",
+    "huong_xu_ly": "Kiểm tra liên tục dây tín hiệu, vệ sinh MAF, thay thử MAF nếu cần."
+  },
+  "P0103": {
+    "mo_ta": "Tín hiệu MAF cao.",
+    "nguyen_nhan": "Chạm nguồn, MAF lỗi, rò khí ở phía trước MAF.",
+    "huong_xu_ly": "Kiểm tra dây tín hiệu, nguồn 5V, so sánh dữ liệu MAF với thực tế."
+  },
+  "P0105": {
+    "mo_ta": "Lỗi mạch cảm biến áp suất tuyệt đối ống nạp (MAP).",
+    "nguyen_nhan": "MAP hỏng, tắc lỗ đo, dây tín hiệu đứt/chập, nguồn tham chiếu lỗi.",
+    "huong_xu_ly": "Đo điện áp MAP, kiểm tra ống chân không (nếu có), vệ sinh/thay MAP."
+  },
+  "P0106": {
+    "mo_ta": "Tín hiệu MAP bất thường.",
+    "nguyen_nhan": "MAP sai lệch, rò chân không, tín hiệu không tương ứng với tải/RPM.",
+    "huong_xu_ly": "So sánh giá trị MAP với áp suất khí quyển, kiểm tra rò rỉ và cảm biến."
+  },
+  "P0107": {
+    "mo_ta": "Tín hiệu MAP thấp (chạm mass/hở nguồn).",
+    "nguyen_nhan": "Chạm mass, cảm biến hỏng, dây đứt.",
+    "huong_xu_ly": "Kiểm tra dây, đo điện áp, thay MAP nếu cần."
+  },
+  "P0108": {
+    "mo_ta": "Tín hiệu MAP cao (chạm nguồn).",
+    "nguyen_nhan": "Chạm 5V, MAP lỗi.",
+    "huong_xu_ly": "Kiểm tra mạch, thay MAP nếu sai."
+  },
+  "P0110": {
+    "mo_ta": "Lỗi mạch cảm biến nhiệt độ khí nạp (IAT).",
+    "nguyen_nhan": "Cảm biến đặt sai, đứt dây, chạm mát hoặc chạm nguồn.",
+    "huong_xu_ly": "Đo điện trở IAT theo nhiệt độ, kiểm tra dây, thay cảm biến."
+  },
+  "P0112": {
+    "mo_ta": "Tín hiệu IAT thấp (nhiệt độ rất thấp/chạm mass).",
+    "nguyen_nhan": "Đoản mạch xuống mass, cảm biến lỗi.",
+    "huong_xu_ly": "Kiểm tra mạch, đo điện áp, thay cảm biến."
+  },
+  "P0113": {
+    "mo_ta": "Tín hiệu IAT cao (nhiệt độ rất cao/hở mạch).",
+    "nguyen_nhan": "Đứt dây, giắc lỏng.",
+    "huong_xu_ly": "Kiểm tra kết nối, đo lại cảm biến."
+  },
+  "P0115": {
+    "mo_ta": "Lỗi mạch cảm biến nhiệt độ nước làm mát (ECT).",
+    "nguyen_nhan": "Cảm biến hỏng, dây tín hiệu lỗi.",
+    "huong_xu_ly": "Đo điện trở ECT theo nhiệt độ, kiểm tra nguồn/mass."
+  },
+  "P0117": {
+    "mo_ta": "Tín hiệu ECT thấp (chạm mass).",
+    "nguyen_nhan": "Chập mạch, cảm biến lỗi.",
+    "huong_xu_ly": "Kiểm tra dây, thay ECT nếu cần."
+  },
+  "P0118": {
+    "mo_ta": "Tín hiệu ECT cao (hở mạch).",
+    "nguyen_nhan": "Đứt dây, giắc lỏng.",
+    "huong_xu_ly": "Kiểm tra liên tục mạch, siết lại giắc."
+  },
+  "P0120": {
+    "mo_ta": "Lỗi mạch cảm biến vị trí bướm ga/bàn đạp ga (TPS/APP).",
+    "nguyen_nhan": "Cảm biến mòn, lệch, dây tín hiệu lỗi.",
+    "huong_xu_ly": "Đo đặc tuyến TPS/APP, kiểm tra nguồn 5V, mass và tín hiệu ra."
+  },
+  "P0122": {
+    "mo_ta": "Tín hiệu TPS thấp.",
+    "nguyen_nhan": "Chạm mass, cảm biến lỗi.",
+    "huong_xu_ly": "Kiểm tra dây, đo điện áp, thay cảm biến."
+  },
+  "P0123": {
+    "mo_ta": "Tín hiệu TPS cao.",
+    "nguyen_nhan": "Chạm nguồn, TPS sai lệch.",
+    "huong_xu_ly": "Kiểm tra điện áp, thay TPS nếu không đúng dải."
+  },
+  "P0171": {
+    "mo_ta": "Hòa khí nghèo (Bank 1).",
+    "nguyen_nhan": "Hút gió phụ, áp suất nhiên liệu thấp, kim phun tắc, MAF sai, rò khí xả trước O2.",
+    "huong_xu_ly": "Kiểm tra rò khí nạp, đo áp suất nhiên liệu, vệ sinh kim phun, kiểm tra MAF và O2."
+  },
+  "P0172": {
+    "mo_ta": "Hòa khí đậm (Bank 1).",
+    "nguyen_nhan": "Kim phun rò, áp suất nhiên liệu cao, MAF sai, O2 lỗi.",
+    "huong_xu_ly": "Kiểm tra áp suất nhiên liệu, rò rỉ kim phun, dữ liệu O2/MAF."
+  },
+  "P0200": {
+    "mo_ta": "Lỗi mạch điều khiển kim phun.",
+    "nguyen_nhan": "Đứt dây, chạm mass, chạm nguồn, driver ECU lỗi.",
+    "huong_xu_ly": "Kiểm tra điện trở kim phun, mạch điều khiển, dùng đèn thử/noid light."
+  },
+  "P0300": {
+    "mo_ta": "Đánh lửa sai ngẫu nhiên trên nhiều xi lanh.",
+    "nguyen_nhan": "Bugì mòn, bobin yếu, dây cao áp rò, kim phun bẩn, hòa khí sai, nén kém.",
+    "huong_xu_ly": "Đọc thêm mã kèm theo, kiểm tra bugì, bobin, kim phun, đo áp suất nén, kiểm tra rò khí nạp/xả."
+  },
+  "P0301": {
+    "mo_ta": "Đánh lửa sai xi lanh 1.",
+    "nguyen_nhan": "Bugì/bobin/kim phun xi lanh 1 lỗi, nén kém.",
+    "huong_xu_ly": "Đổi chéo bugì/bobin, đo nén, kiểm tra kim phun."
+  },
+  "P0302": {
+    "mo_ta": "Đánh lửa sai xi lanh 2.",
+    "nguyen_nhan": "Tương tự P0301 nhưng ở xi lanh 2.",
+    "huong_xu_ly": "Kiểm tra bugì, bobin, kim phun, nén."
+  },
+  "P0303": {
+    "mo_ta": "Đánh lửa sai xi lanh 3.",
+    "nguyen_nhan": "Hệ đánh lửa/kim phun hoặc nén xi lanh 3.",
+    "huong_xu_ly": "So sánh với xi lanh tốt, đổi chéo linh kiện."
+  },
+  "P0304": {
+    "mo_ta": "Đánh lửa sai xi lanh 4.",
+    "nguyen_nhan": "Giống các mã misfire đơn.",
+    "huong_xu_ly": "Kiểm tra bugì, bobin, kim phun, nén."
+  },
+  "P0335": {
+    "mo_ta": "Lỗi cảm biến vị trí trục khuỷu (CKP).",
+    "nguyen_nhan": "Cảm biến hỏng, khe hở sai, vòng răng bẩn/gãy, dây chập.",
+    "huong_xu_ly": "Kiểm tra giắc, đo tín hiệu CKP bằng oscilloscope/máy chẩn đoán."
+  },
+  "P0340": {
+    "mo_ta": "Lỗi cảm biến vị trí trục cam (CMP).",
+    "nguyen_nhan": "CMP lỗi, dây, sai đồng bộ với CKP.",
+    "huong_xu_ly": "Kiểm tra nguồn, mass, tín hiệu CMP, dây đai/xích cam."
+  },
+  "P0400": {
+    "mo_ta": "Lưu lượng EGR không đúng.",
+    "nguyen_nhan": "Van EGR kẹt, muội than, chân không/điện điều khiển lỗi.",
+    "huong_xu_ly": "Vệ sinh EGR, kiểm tra điều khiển, ống dẫn."
+  },
+  "P0420": {
+    "mo_ta": "Hiệu suất xúc tác thấp (Bank 1).",
+    "nguyen_nhan": "Catalyst xuống cấp, rò khí xả, O2 sau xúc tác lỗi.",
+    "huong_xu_ly": "Kiểm tra rò rỉ, so sánh tín hiệu O2 trước/sau, đo áp suất ngược."
+  },
+  "P0440": {
+    "mo_ta": "Lỗi hệ thống EVAP.",
+    "nguyen_nhan": "Nắp xăng hở, rò ống, van purge/vent lỗi.",
+    "huong_xu_ly": "Kiểm tra nắp bình xăng, đường ống, test van EVAP."
+  },
+  "P0500": {
+    "mo_ta": "Lỗi cảm biến tốc độ xe (VSS).",
+    "nguyen_nhan": "Cảm biến hỏng, dây lỗi, bánh răng tín hiệu mòn.",
+    "huong_xu_ly": "Đo tín hiệu VSS, kiểm tra dây tới cụm đồng hồ/ECU."
+  },
+  "P0600": {
+    "mo_ta": "Lỗi truyền thông serial với ECU phụ.",
+    "nguyen_nhan": "Mất kết nối, dây CAN/K-line lỗi, module phụ không phản hồi.",
+    "huong_xu_ly": "Kiểm tra giắc, dây, nguồn các ECU liên quan."
+  },
+  "P0700": {
+    "mo_ta": "ECU động cơ báo có lỗi trong hộp số tự động.",
+    "nguyen_nhan": "Lỗi lưu trong TCM.",
+    "huong_xu_ly": "Dùng máy chẩn đoán đọc mã trong TCM để xác định chi tiết."
+  },
+  "P0715": {
+    "mo_ta": "Lỗi cảm biến tốc độ trục vào hộp số.",
+    "nguyen_nhan": "Cảm biến hỏng, dây tín hiệu lỗi.",
+    "huong_xu_ly": "Kiểm tra cảm biến, dây, đo tín hiệu."
+  },
+  "P0720": {
+    "mo_ta": "Lỗi cảm biến tốc độ trục ra hộp số.",
+    "nguyen_nhan": "Cảm biến hỏng, dây, bánh răng.",
+    "huong_xu_ly": "Kiểm tra cơ khí và tín hiệu điện."
+  },
+  "P0800": {
+    "mo_ta": "Lỗi hệ thống điều khiển truyền lực (hộp số/4WD).",
+    "nguyen_nhan": "Module điều khiển truyền lực báo lỗi.",
+    "huong_xu_ly": "Đọc mã cụ thể trong module liên quan."
+  },
+  "C0035": {
+    "mo_ta": "Lỗi cảm biến tốc độ bánh xe trước trái.",
+    "nguyen_nhan": "Cảm biến ABS, dây, vòng từ bẩn/hỏng.",
+    "huong_xu_ly": "Kiểm tra dây, đo tín hiệu, vệ sinh/ thay cảm biến."
+  },
+  "C0040": {
+    "mo_ta": "Lỗi cảm biến tốc độ bánh xe trước phải.",
+    "nguyen_nhan": "Tương tự C0035.",
+    "huong_xu_ly": "Kiểm tra cảm biến và dây."
+  },
+  "C0045": {
+    "mo_ta": "Lỗi cảm biến tốc độ bánh xe sau trái.",
+    "nguyen_nhan": "Cảm biến/bánh răng/bụi bẩn.",
+    "huong_xu_ly": "Kiểm tra, vệ sinh, thay thế."
+  },
+  "C0050": {
+    "mo_ta": "Lỗi cảm biến tốc độ bánh xe sau phải.",
+    "nguyen_nhan": "Tương tự C0045.",
+    "huong_xu_ly": "Kiểm tra hệ thống ABS."
+  },
+  "C0110": {
+    "mo_ta": "Lỗi bơm ABS.",
+    "nguyen_nhan": "Bơm hỏng, rơ le, dây.",
+    "huong_xu_ly": "Kiểm tra nguồn, mass, hoạt động bơm."
+  },
+  "B1000": {
+    "mo_ta": "Lỗi module túi khí hoặc cấu hình.",
+    "nguyen_nhan": "Module SRS lỗi, cấu hình sai, nguồn cấp không ổn định.",
+    "huong_xu_ly": "Đo nguồn, kiểm tra giắc SRS, đọc mã chi tiết."
+  },
+  "B1600": {
+    "mo_ta": "Lỗi nhận dạng chìa khóa / immobilizer.",
+    "nguyen_nhan": "Chìa khóa sai, cuộn đọc, module IMMO lỗi.",
+    "huong_xu_ly": "Thử chìa khác, kiểm tra cuộn vòng dây, đọc lỗi IMMO."
+  },
+  "U0100": {
+    "mo_ta": "Mất liên lạc với ECU động cơ.",
+    "nguyen_nhan": "Lỗi CAN, mất nguồn ECU, giắc lỏng.",
+    "huong_xu_ly": "Kiểm tra nguồn/mass ECU, dây CAN, giắc."
+  },
+  "U0140": {
+    "mo_ta": "Mất liên lạc với BCM/Module thân xe.",
+    "nguyen_nhan": "Lỗi đường truyền, module BCM tắt nguồn.",
+    "huong_xu_ly": "Kiểm tra cầu chì, nguồn, dây CAN, module BCM."
+  }
+}
+
